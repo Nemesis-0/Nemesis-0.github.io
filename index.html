@@ -1,178 +1,175 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miao Chen | Statistics at UIUC</title>
-
-  <meta
-    name="description"
-    content="Miao Chen is an undergraduate student in Statistics with a minor in Mathematics at the University of Illinois Urbana-Champaign (UIUC), interested in statistical modeling and machine learning, prediction, validation, and data-driven decision-making."
-  >
-
+  <meta name="author" content="Miao Chen">
+  <meta name="description" content="Miao Chen is a statistics undergraduate at the University of Illinois Urbana-Champaign with research interests in statistical machine learning, probabilistic modeling, and decision-making under uncertainty.">
   <link rel="canonical" href="https://nemesis-0.github.io/">
-
-  <!-- Social preview metadata -->
   <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Miao Chen">
   <meta property="og:title" content="Miao Chen | Statistics at UIUC">
-  <meta
-    property="og:description"
-    content="Statistics undergraduate and Mathematics minor at the University of Illinois Urbana-Champaign, interested in statistical modeling and machine learning."
-  >
+  <meta property="og:description" content="Miao Chen is a statistics undergraduate at the University of Illinois Urbana-Champaign with research interests in statistical machine learning, probabilistic modeling, and decision-making under uncertainty.">
   <meta property="og:url" content="https://nemesis-0.github.io/">
   <meta property="og:image" content="https://nemesis-0.github.io/miao-chen-uiuc.jpg">
-
-  <!-- Structured data -->
+  <meta property="og:image:alt" content="Miao Chen">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Miao Chen | Statistics at UIUC">
+  <meta name="twitter:description" content="Miao Chen is a statistics undergraduate at the University of Illinois Urbana-Champaign with research interests in statistical machine learning, probabilistic modeling, and decision-making under uncertainty.">
+  <meta name="twitter:image" content="https://nemesis-0.github.io/miao-chen-uiuc.jpg">
+  <meta name="twitter:image:alt" content="Miao Chen">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "url": "https://nemesis-0.github.io/",
-    "name": "Miao Chen | Statistics at UIUC",
-    "mainEntity": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://nemesis-0.github.io/#website",
+      "url": "https://nemesis-0.github.io/",
+      "name": "Miao Chen",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://nemesis-0.github.io/#person"
+      }
+    },
+    {
       "@type": "Person",
+      "@id": "https://nemesis-0.github.io/#person",
       "name": "Miao Chen",
       "url": "https://nemesis-0.github.io/",
       "image": "https://nemesis-0.github.io/miao-chen-uiuc.jpg",
-      "description": "Undergraduate student in Statistics with a minor in Mathematics at the University of Illinois Urbana-Champaign, interested in statistical modeling and machine learning.",
+      "description": "Miao Chen is a statistics undergraduate at the University of Illinois Urbana-Champaign with research interests in statistical machine learning, probabilistic modeling, and decision-making under uncertainty.",
+      "jobTitle": "Undergraduate Researcher",
       "affiliation": {
         "@type": "CollegeOrUniversity",
-        "name": "University of Illinois Urbana-Champaign",
-        "url": "https://illinois.edu/"
+        "name": "University of Illinois Urbana-Champaign"
       },
       "sameAs": [
         "https://github.com/Nemesis-0",
         "https://www.linkedin.com/in/miaoc3/"
+      ],
+      "knowsAbout": [
+        "Statistical machine learning",
+        "Probabilistic modeling",
+        "Decision-making under uncertainty"
       ]
     }
-  }
+  ]
+}
   </script>
-
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      color: #222;
       background: #fff;
-      line-height: 1.6;
+      color: #202124;
+      font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-text-size-adjust: 100%;
     }
-
-    .container {
-      max-width: 980px;
+    main {
+      width: min(57.5rem, 100% - 4rem);
       margin: 0 auto;
-      padding: 90px 28px;
+      padding: clamp(3rem, 6vw, 5rem) 0 4.5rem;
     }
-
-    .profile {
-      display: flex;
+    header {
+      display: grid;
+      grid-template-columns: 10.625rem minmax(0,1fr);
+      gap: clamp(1.6rem, 3.8vw, 2.5rem);
       align-items: center;
-      gap: 42px;
     }
-
-    .profile img {
-      width: 180px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    h1 {
-      margin: 0 0 6px;
-      font-size: 38px;
-      font-weight: 650;
-      letter-spacing: -0.5px;
-    }
-
-    .affiliation {
-      margin: 0 0 18px;
-      color: #555;
-      font-size: 17px;
-    }
-
-    .bio {
-      margin: 0;
-      font-size: 17px;
-    }
-
-    .links {
-      margin-top: 20px;
-    }
-
-    .links a {
-      color: #2457a7;
-      text-decoration: none;
-      margin-right: 18px;
-    }
-
-    .links a:hover {
-      text-decoration: underline;
-    }
-
-    @media (min-width: 900px) {
-      .affiliation {
-        white-space: nowrap;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        padding-top: 55px;
-      }
-
-      .profile {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 24px;
-      }
-
-      .profile img {
-        width: 150px;
-        height: 150px;
-      }
+    img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; display: block; }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1 { font-size: 2.375rem; line-height: 1.16; letter-spacing: -.035em; font-weight: 700; }
+    .education, .interests { font-size: 1.0625rem; line-height: 1.52; text-wrap: pretty; }
+    .education { color: #555; margin-top: .45rem; }
+    .interests { margin-top: .82rem; max-width: 43rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .15rem 1.4rem; margin-top: .78rem; }
+    a { color: #245ca6; text-decoration: none; text-underline-offset: .18em; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid #245ca6; outline-offset: 3px; border-radius: 2px; }
+    section { margin-top: 2.5rem; }
+    h2 { padding-bottom: .45rem; border-bottom: 1px solid #e2e5e9; font-size: 1.4375rem;
+         letter-spacing: -.02em; line-height: 1.3; font-weight: 700; }
+    article { margin-top: 1.2rem; break-inside: avoid; }
+    article + article { margin-top: 1.4rem; }
+    h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.46; text-wrap: pretty; }
+    ul { margin-top: .32rem; padding-left: 1.32rem; }
+    li { padding-left: .1rem; text-wrap: pretty; }
+    li + li { margin-top: .15rem; }
+    li::marker { font-size: .84em; }
+    .poster { margin: .48rem 0 0 1.42rem; color: #555; font-size: .875rem; line-height: 1.55; font-style: italic; }
+    .poster span { white-space: nowrap; }
+    @media (max-width: 46rem) {
+      main { width: calc(100% - 2.75rem); padding: 2.25rem 0 3rem; }
+      header { grid-template-columns: 1fr; gap: 1rem; }
+      img { width: 7.5rem; }
+      h1 { font-size: 2rem; }
+      .education, .interests { font-size: 1rem; }
+      .education span { display: block; }
+      .education .sep { display: none; }
+      section { margin-top: 2rem; }
+      nav { margin-top: .65rem; }
+      nav a { padding: .25rem 0; }
     }
   </style>
 </head>
-
-<body>
-
-  <main class="container">
-    <section class="profile">
-
-      <img
-        src="miao-chen-uiuc.jpg"
-        alt="Miao Chen, Statistics student at the University of Illinois Urbana-Champaign"
-      >
-
+<body data-homepage="miao-v5-jmm17693">
+  <main>
+    <header>
+      <img src="miao-chen-uiuc.jpg" width="170" height="170" alt="Miao Chen, Statistics student at the University of Illinois Urbana-Champaign">
       <div>
-
         <h1>Miao Chen</h1>
-
-        <p class="affiliation">
-          B.S. Statistics · Mathematics Minor · University of Illinois Urbana-Champaign
-        </p>
-
-        <p class="bio">
-          Interested in statistical modeling and machine learning for
-          prediction, validation, and data-driven decision-making.
-        </p>
-
-        <div class="links">
+        <p class="education">Statistics Undergraduate · Mathematics Minor<span class="sep"> · </span><span>University of Illinois Urbana-Champaign</span></p>
+        <p class="interests">Interested in statistical machine learning, probabilistic modeling, and decision-making under uncertainty.</p>
+        <nav aria-label="Contact and profiles">
+          <a href="mailto:miaoc3@gmail.com">Email</a>
           <a href="https://github.com/Nemesis-0">GitHub</a>
           <a href="https://www.linkedin.com/in/miaoc3/">LinkedIn</a>
-        </div>
-
+        </nav>
       </div>
+    </header>
 
+    <section aria-labelledby="research">
+      <h2 id="research">Research</h2>
+      <article>
+        <h3>Illinois Mathematics Lab — In-Game Win Probabilities</h3>
+        <ul>
+          <li>Developed statistical benchmarks to evaluate ESPN’s in-game NBA win probabilities.</li>
+          <li>Designed controlled experiments using matched neural networks to assess whether scoring history adds predictive value beyond the current game state.</li>
+        </ul>
+        <p class="poster">Poster presentations · UMS 2026 · <span><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Session/17693">JMM 2027</a> (accepted)</span></p>
+      </article>
+      <article>
+        <h3>Illinois Risk Lab — Climate Catastrophe Risk</h3>
+        <ul>
+          <li>Defined physically motivated storm criteria and implemented motion-aware tracking for hail prediction.</li>
+          <li>Evaluated model transfer from atmospheric reanalysis to weather forecasts through controlled comparisons across forecast horizons.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected Projects</h2>
+      <article>
+        <h3><a href="https://github.com/Nemesis-0/clinical-risk-transportability">Clinical Risk Transportability Across Health Systems</a></h3>
+        <ul>
+          <li>Evaluated sepsis risk models across health systems using external validation, distribution-shift diagnostics, and cross-fitted recalibration.</li>
+        </ul>
+      </article>
+      <article>
+        <h3><a href="https://github.com/Nemesis-0/stockout-aware-replenishment-optimization">Stockout-Aware Replenishment Optimization for Perishable Retail</a></h3>
+        <ul>
+          <li>Investigated how demand reconstruction affects forecasting and replenishment decisions under shared capacity constraints.</li>
+        </ul>
+      </article>
+      <article>
+        <h3><a href="https://github.com/Nemesis-0/weather-prediction-market">Weather Information and Prediction-Market Efficiency</a></h3>
+        <ul>
+          <li>Examined the incremental predictive value of weather forecasts beyond market prices using point-in-time data and event studies.</li>
+        </ul>
+      </article>
     </section>
   </main>
-
 </body>
-
 </html>
