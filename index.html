@@ -107,7 +107,6 @@
     li + li { margin-top: .15rem; }
     li::marker { font-size: .84em; }
     .poster { margin: .48rem 0 0 1.42rem; color: #555; font-size: .875rem; line-height: 1.55; font-style: italic; }
-    #selected-projects article p { margin-top: .25rem; }
     .poster span { white-space: nowrap; }
     @media (max-width: 46rem) {
       main { width: calc(100% - 2.75rem); padding: 2.25rem 0 3rem; }
@@ -142,15 +141,15 @@
     <section aria-labelledby="research">
       <h2 id="research">Research</h2>
       <article>
-        <h3><a href="https://iml.math.illinois.edu/fall-2026-iml-projects/">Illinois Mathematics Lab</a> — In-Game Win Probabilities</h3>
+        <h3>Illinois Mathematics Lab — In-Game Win Probabilities</h3>
         <ul>
           <li>Developed statistical benchmarks to evaluate ESPN’s in-game NBA win probabilities.</li>
           <li>Designed controlled experiments using matched neural networks to assess whether scoring history adds predictive value beyond the current game state.</li>
         </ul>
-        <p class="poster">Posters · UMS 2026 · <span><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/72471">JMM 2027 program</a></span></p>
+        <p class="poster">Posters · UMS 2026 · <span><a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/72471">JMM 2027</a></span></p>
       </article>
       <article>
-        <h3><a href="https://asrm.illinois.edu/illinois-risk-lab/illinois-risk-lab-home">Illinois Risk Lab</a> — Climate Catastrophe Risk</h3>
+        <h3>Illinois Risk Lab — Climate Catastrophe Risk</h3>
         <ul>
           <li>Defined physically motivated storm criteria and implemented motion-aware tracking for hail prediction.</li>
           <li>Evaluated model transfer from atmospheric reanalysis to weather forecasts through controlled comparisons across forecast horizons.</li>
@@ -158,23 +157,25 @@
       </article>
     </section>
 
-    <section id="selected-projects" aria-labelledby="projects">
+    <section aria-labelledby="projects">
       <h2 id="projects">Selected Projects</h2>
       <article>
-        <h3><a href="https://github.com/Nemesis-0/stockout-aware-replenishment-optimization">Replenishment under stockouts</a></h3>
-        <p>At equal weekly purchases, changing how the optimizer broke ties reversed the ranking of two replenishment plans. Over 13 simulated weeks, the fill-rate difference on reconstructed demand shifted from −1.55 to +0.59 percentage points.</p>
+        <h3><a href="https://github.com/Nemesis-0/clinical-risk-transportability">Clinical Risk Transportability Across Health Systems</a></h3>
+        <ul>
+          <li>Evaluated sepsis risk models across health systems using external validation, distribution-shift diagnostics, and cross-fitted recalibration.</li>
+        </ul>
       </article>
       <article>
-        <h3><a href="https://github.com/Nemesis-0/weather-prediction-market">Weather forecasts and prediction markets</a></h3>
-        <p>The market study used archive timestamps to estimate when forecasts became available. In a separate Chicago analysis, the temperature model beat a historical benchmark on 208 of 279 mornings and only 3 of 279 evenings.</p>
+        <h3><a href="https://github.com/Nemesis-0/stockout-aware-replenishment-optimization">Stockout-Aware Replenishment Optimization for Perishable Retail</a></h3>
+        <ul>
+          <li>Investigated how demand reconstruction affects forecasting and replenishment decisions under shared capacity constraints.</li>
+        </ul>
       </article>
       <article>
-        <h3><a href="https://github.com/Nemesis-0/clinical-risk-transportability">Clinical risk across health systems</a></h3>
-        <p>In a second health system, a sepsis model predicted an average risk of 1.66% against an observed event rate of 0.97%. In a cross-fitted analysis of local outcomes, updating the intercept alone reduced log loss.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Nemesis-0/atmospheric-co2-forecasting">Atmospheric CO₂ forecasting</a></h3>
-        <p>Across 23 rolling forecast origins, the seasonal model’s 80% prediction intervals covered 86.4% of monthly observations. In the 2024–25 holdout, only 11 of 24 observations fell inside those intervals.</p>
+        <h3><a href="https://github.com/Nemesis-0/weather-prediction-market">Weather Information and Prediction-Market Efficiency</a></h3>
+        <ul>
+          <li>Examined the incremental predictive value of weather forecasts beyond market prices using point-in-time data and event studies.</li>
+        </ul>
       </article>
     </section>
   </main>
